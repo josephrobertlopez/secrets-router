@@ -1,5 +1,9 @@
 # secrets-router
 
+> **Status:** Working MCP server with tests.
+>
+> **Family:** Agent tooling
+
 MCP server for credential isolation in agent workflows.
 
 **Problem:** AI agents need to fill passwords, card numbers, and API keys into browsers and APIs. If the agent sees the value, it enters the context window and potentially logs, tool calls, or conversation history. secrets-router keeps credential values inside the server process -- the agent sees only opaque handles and masked previews.
