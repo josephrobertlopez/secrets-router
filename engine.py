@@ -10,7 +10,7 @@ import yaml
 import asyncio
 import re
 from pathlib import Path
-from typing import Any, Callable, Awaitable
+from typing import Callable, Awaitable
 
 
 class RecipeEngine:

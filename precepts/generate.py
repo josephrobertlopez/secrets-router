@@ -5,7 +5,6 @@ Scans the vault, extracts metadata (never values), saves to inventory.yaml.
 Agents read this to know what credentials exist before writing recipes.
 """
 import subprocess
-import json
 import yaml
 import sys
 from pathlib import Path
