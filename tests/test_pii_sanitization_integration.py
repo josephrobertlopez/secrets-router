@@ -16,7 +16,6 @@ Tests that Layer 3 sanitization is actually called in production and catches
 Run: pytest tests/test_pii_sanitization_integration.py -v
 """
 
-import asyncio
 import json
 import os
 import sys

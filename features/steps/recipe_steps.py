@@ -1,7 +1,6 @@
 """Step definitions for recipe engine tests."""
 
 import asyncio
-import yaml
 from pathlib import Path
 from behave import given, when, then, step
 
