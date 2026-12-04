@@ -71,7 +71,6 @@ class RecipeEngine:
         for namespace, spec in creds_spec.items():
             store = spec.get("store")
             item = spec.get("item")
-            fields = spec.get("fields", {})
 
             if not store or not item:
                 raise ValueError(

@@ -379,7 +379,7 @@ def step_extract_executes(context):
         async def on_gate(name, message, screenshot):
             return True
 
-        result = await context.engine.execute(
+        await context.engine.execute(
             context.recipe,
             on_percept,
             on_gate,
